@@ -133,5 +133,5 @@
   ],
   "updated_at": "2026-11-20T10:26+09:00",
   "reader": "claude",
-  "last_error": "2026-12-25T11:45+09:00 Claude API error 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiMgLvFxSPNAybh1rEmL1\"}"
+  "last_error": "2026-12-25T18:27+09:00 Claude API error 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiND4TX3FBYKqkcP9p3xo\"}"
 }
